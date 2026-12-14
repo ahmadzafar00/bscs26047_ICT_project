@@ -447,3 +447,24 @@ After that I submitted my repo link.
 Values I used: Repository = https://github.com/ahmadzafar00/bscs26047_ICT_project
 Problems and fixes: No problem.
 Result: New project structure is on GitHub and .env is not visible there.
+
+
+=====================================================================
+LAB 15 LOG
+=====================================================================
+
+I asked the Antigravity following thing
+
+
+* make the prompt look clean not change anything
+* The frontend must look clean (be creative).
+* HTML, CSS and JavaScript must be in separate files (index.html, style.css and script.js).
+* No backend file may be changed.
+* .. you can only do changes in the pubic folder .. the css file and html and script js should in public folder ..
+* the frontend should be clean , vibrant and very very aesthetic .. it should look very appealing to the eye .. so much appealing that you just want to see it so much ..
+* Add animaions too ..
+* MAKE IT LOOOK full aesthetic and dont fucking change the background file .. just change the public folder ...
+* you are not allowed to touch anything except public folder
+
+I changed the text .. Because it wrote pdf in the question box .. I removed that ..and i also change little bit color
+
